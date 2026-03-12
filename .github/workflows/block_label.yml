@@ -14,7 +14,7 @@ on:
       - ready_for_review
 jobs:
   check_label:
-    name: Check Merge On Hold
+    name: block-label
     if: |
       !github.event.pull_request.draft &&
       github.event.pull_request.state == 'open'
